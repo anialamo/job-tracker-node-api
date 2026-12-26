@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "company": "Amazon",
+    "role": "Dev Ops",
+    "status": "rejected",
+    "createdAt": "2026-12-18"
+  },
+  {
+    "id": 2,
+    "company": "Google",
+    "role": "Frontend engineer",
+    "status": "interview",
+    "createdAt": "2026-12-05"
+  },
+  {
+    "id": 3,
+    "company": "Google",
+    "role": "SWE",
+    "status": "applied",
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "4",
+    "company": "AWS",
+    "role": "Dev Ops Middle",
+    "status": "rejected",
+    "createdAt": "2026-12-26"
+  },
+  {
+    "id": "5",
+    "company": "AWS",
+    "role": "Dev Ops Senior",
+    "status": "interview",
+    "createdAt": "2026-12-26"
+  }
+]
